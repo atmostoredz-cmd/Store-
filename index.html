@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATMO T-Shirt Store</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+/* Navbar */
+.navbar {
+    background: #0a1f44;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar h1 {
+    margin: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to left, #0a1f44, #123a7a);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: white;
+    color: #0a1f44;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Products */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.section h3 {
+    color: #0a1f44;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    color: #0a1f44;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.buy {
+    background: #0a1f44;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    background: #0a1f44;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h1>ATMO T-Shirt</h1>
+    <div>
+        <a href="#">الرئيسية</a>
+        <a href="#">التصاميم</a>
+        <a href="#">اتصل بنا</a>
+    </div>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+    <h2>تيشيرتات عصرية في الجزائر 🇩🇿</h2>
+    <p>تصاميم مميزة - جودة عالية - توصيل سريع</p>
+    <a href="#" class="btn">اكتشف الآن</a>
+</div>
+
+<!-- Products -->
+<div class="section">
+    <h3>أفضل التيشيرتات</h3>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h4>T-Shirt Basic</h4>
+            <p class="price">2200 دج</p>
+            <button class="buy">اطلب الآن</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h4>T-Shirt Black Style</h4>
+            <p class="price">2500 دج</p>
+            <button class="buy">اطلب الآن</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h4>T-Shirt White Clean</h4>
+            <p class="price">2300 دج</p>
+            <button class="buy">اطلب الآن</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h4>T-Shirt Urban</h4>
+            <p class="price">2700 دج</p>
+            <button class="buy">اطلب الآن</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    <p>ATMO T-Shirt Store DZ © 2026</p>
+</div>
+
+</body>
+</html>
